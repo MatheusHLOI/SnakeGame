@@ -1,4 +1,4 @@
-﻿namespace SnakeGameGPT.Models.Enuns
+﻿namespace SnakeGame.Models.Enuns
 {
     public readonly struct Position
     {

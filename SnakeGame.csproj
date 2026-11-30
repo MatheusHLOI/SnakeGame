@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Resouces\Images\snake.ico</ApplicationIcon>
+    <UseWindowsForms>False</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="TESTE\**" />
+    <EmbeddedResource Remove="TESTE\**" />
+    <None Remove="TESTE\**" />
+    <Page Remove="TESTE\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ApplicationDefinition Include="AppConfig\\App.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resouces\Images\snake.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resouces\Images\snake.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Mawerer_Maldade">
+      <HintPath>..\MatheusHLOI\Estudo_Facul_A3_Mawerer_Maldade\bin\Debug\net9.0-windows\Mawerer_Maldade.dll</HintPath>
+      <Private>True</Private>
+      <EmbedInteropTypes></EmbedInteropTypes>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\MatheusHLOI\Estudo_Facul_A3_Mawerer_Maldade\Resources\ImagemForPopUp.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

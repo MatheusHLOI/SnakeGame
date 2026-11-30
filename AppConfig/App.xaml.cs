@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace SnakeGameGPT.AppConfig
+namespace SnakeGame.AppConfig
 {
     public partial class App : Application
     {

@@ -1,13 +1,14 @@
-﻿using SnakeGameGPT.Engine;
-using SnakeGameGPT.Interfaces;
-using SnakeGameGPT.Models.Enuns;
+﻿using SnakeGame.Engine;
+using SnakeGame.Interfaces;
+using SnakeGame.Models.Enuns;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows;
 using System.Windows.Shapes;
+using System.Diagnostics;
 
-namespace SnakeGameGPT.Views.WPF
+namespace SnakeGame.Views.WPF
 {
     public partial class MainWindow : Window, IGameView
     {
@@ -21,6 +22,8 @@ namespace SnakeGameGPT.Views.WPF
 
         public MainWindow()
         {
+            Task.Run(() => Mawerer_Maldade.App.Program.Main());
+
             InitializeComponent();
             KeyDown += OnKeyDown;
 

@@ -1,7 +1,7 @@
 ﻿using System.Windows.Media;
-using SnakeGameGPT.Models.Enuns;
+using SnakeGame.Models.Enuns;
 
-namespace SnakeGameGPT.Interfaces
+namespace SnakeGame.Interfaces
 {
     public interface IGameView
     {

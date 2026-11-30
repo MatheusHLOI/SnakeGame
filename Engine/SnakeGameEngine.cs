@@ -1,12 +1,12 @@
 ﻿using System;
 using System.Windows.Threading;
 using System.Windows.Media;
-using SnakeGameGPT.Entities;
-using SnakeGameGPT.Interfaces;
-using SnakeGameGPT.Models;
-using SnakeGameGPT.Models.Enuns;
+using SnakeGame.Entities;
+using SnakeGame.Interfaces;
+using SnakeGame.Models;
+using SnakeGame.Models.Enuns;
 
-namespace SnakeGameGPT.Engine
+namespace SnakeGame.Engine
 {
     public class SnakeGameEngine
     {

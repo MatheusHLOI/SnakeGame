@@ -1,7 +1,7 @@
-﻿using SnakeGameGPT.Models;
-using SnakeGameGPT.Models.Enuns;
+﻿using SnakeGame.Models;
+using SnakeGame.Models.Enuns;
 
-namespace SnakeGameGPT.Entities
+namespace SnakeGame.Entities
 {
     public class Snake
     {
